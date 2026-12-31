@@ -119,6 +119,20 @@
     } catch (e) { done(e, ""); }
   };
 
+  /* 读取在线统计汇总：GET {statsEndpoint}/stats/summary（失败时静默返回 null，页面继续用构建时的计数） */
+  NB.fetchStats = function (callback) {
+    var endpoint = String(NB.statsEndpoint || "").replace(/\/+$/, "");
+    if (!endpoint) { if (callback) callback(null); return; }
+    NB.xhr("GET", endpoint + "/stats/summary?t=" + new Date().getTime(), null, null, function (err, text) {
+      var data = null;
+      if (!err) {
+        try { data = JSON.parse(text); } catch (e) { err = e; }
+      }
+      if (err || !data || !data.ok || !data.packages) { if (callback) callback(null); return; }
+      if (callback) callback(data);
+    });
+  };
+
   /* 读取仓库数据：优先使用内嵌的 repo-data.js 立即渲染，再异步刷新 repo.json
      这样即使旧浏览器缺少 fetch/Promise 或网络较慢，页面也不会卡在“正在加载” */
   NB.loadRepo = function (callback) {
@@ -202,17 +216,26 @@
   };
 
   /* 下载统计上报：sendBeacon 可用则用，否则 XHR POST；失败不影响下载 */
-  NB.reportDownload = function (pkgId, version) {
+  NB.reportDownload = function (pkgId, version, done) {
     var endpoint = String(NB.statsEndpoint || "").replace(/\/+$/, "");
-    if (!endpoint || !pkgId) return;
+    if (!endpoint || !pkgId) { if (done) done(new Error("未配置统计接口")); return; }
     var body = JSON.stringify({ id: pkgId, version: version || "" });
     try {
       if (navigator.sendBeacon && typeof Blob !== "undefined") {
         var blob = new Blob([body], { type: "application/json" });
-        if (navigator.sendBeacon(endpoint + "/stats/hit", blob)) return;
+        if (navigator.sendBeacon(endpoint + "/stats/hit", blob)) {
+          if (done) done(null, null);
+          return;
+        }
       }
     } catch (e) { /* 继续用 XHR */ }
-    NB.xhr("POST", endpoint + "/stats/hit", body, { "Content-Type": "application/json" }, function () {});
+    NB.xhr("POST", endpoint + "/stats/hit", body, { "Content-Type": "application/json" }, function (err, text) {
+      var data = null;
+      if (!err) {
+        try { data = JSON.parse(text); } catch (e2) { /* 忽略解析失败 */ }
+      }
+      if (done) done(err, data);
+    });
   };
 
   function flash(el, text) {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T00:58:35+08:00",
+  "generatedAt": "2027-01-01T03:36:44+08:00",
   "repo": {
     "name": "NP Repo",
     "label": "NP Repo",
@@ -37,7 +37,7 @@
       "id": "top.haonp.clutch",
       "name": "Clutch+",
       "version": "1.7.8",
-      "summary": "Clutch+ — 图形化 IPA 砸壳工具。支持 iOS 4–10、批量砸壳、可配置文件命名格式。",
+      "summary": "图形化 IPA 砸壳工具。支持 iOS 4–10、批量砸壳、可配置文件命名格式。",
       "description": "",
       "section": "Utilities",
       "sectionName": "实用工具",

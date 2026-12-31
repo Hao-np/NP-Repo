@@ -3,23 +3,23 @@ Label: NP Repo
 Suite: stable
 Version: 1.0.0
 Codename: ios
-Date: Thu, 31 Dec 2026 16:58:35 UTC
+Date: Thu, 31 Dec 2026 19:36:44 UTC
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: 由Hao搭建的个人源，欢迎使用。
 MD5Sum:
- 503a13418bef0c2dec78aa9baf5b5233      831 Packages
- 1ebc4e82bdea0a8d638521aaea804ee7      603 Packages.gz
- d0489d8b3a4fa8cc2dfb6e833dd2f23f      658 Packages.bz2
+ 993cafe7afbdc63baa9565274ab0e455      819 Packages
+ 9a0876b1fe9ec1b35d334a49069bd772      596 Packages.gz
+ bb6f54663d420c41906ee2d5ae9514e5      661 Packages.bz2
 SHA1:
- cdfb9f6b907b9ad167cfb4a867fabda0d7175a26      831 Packages
- 76f535591ccca29a9bd181115dae8e7b6f8c273d      603 Packages.gz
- d517be4835a93088e3bd137d7eb0a856011b46d8      658 Packages.bz2
+ dbc83c7e0de5b0e0716466487e658e1109404ab0      819 Packages
+ c4ff7c72bebc25bfa3d7dce99faf1f0152911760      596 Packages.gz
+ df20b996ae76a32d54dde6c5611e0bcba1a8698c      661 Packages.bz2
 SHA256:
- 67b6b79799d8b99041a478cfda841fdb4572113cc3c3a126994ba720c46736d1      831 Packages
- dffa179f2bc539164fb7268976b0482cf48f7e77ac4e2fe6ba5d9aa634d98c5d      603 Packages.gz
- 4d857fbce78c87fe89744a069ca00d6e9a82fcca82da2aeeebf863189ebd785e      658 Packages.bz2
+ 6c36e745716289a6763b050deaab7ebd022b66dfe10e0e3ff289a5bb67e34b6b      819 Packages
+ 16b943cb5439ba3f64f72df9e583674a9243fbddf9b40eaec5dec331fb2e79cf      596 Packages.gz
+ 5e3a5f365c9b75d4a427bed6bf803c78681104da723b2cac62aacf185c8c1c53      661 Packages.bz2
 SHA512:
- e7f5acc0bf24ae8368ff371a127cd1eab4031421f22a0935b17d149e2db760f500f4c5562ed74dc3b511fbdf76b9ed35c1d0a5ddaf9d41cdf929c661eeae933a      831 Packages
- f23afb1082273fd0158fc2d116f15abae60740827bb0a38d90d88a76d30adc9e5f1937d699cba0b0620f20969fe5a8ddf1143bbfbf91231cd8de4d228796f061      603 Packages.gz
- 4149bee8a1c30a1fb7535e86d30b0f974763196c2c4523267ff76c54bcc08edc3f88438abfc22d3e2d1e7afeb2830e51363dfc19256d8173f84cfa3be3b10cc7      658 Packages.bz2
+ 550eac0508b5d46066fa0c20e3b754ccbfd777ca127e49e32147d27672e7bd567af821799bb39dd50f17b5b6aef4d0450e31a691551cbd046140eb72d9362101      819 Packages
+ ee39fb632a809762e11fbb0dc6bb64f16cd1748d2dd9a5c5a8c31432a7b8c59224a70353f38dc24a01d3def0ae9554d32f81c37ff98f1bdb9f06cd2bc3819eb3      596 Packages.gz
+ 0fbc61913444bab03606a411e9abba0e5538527324449da78db6bc3fa40b413deaefc3ce4d69d58ce4d6fb7b80a4891e3b79c7e2b4af9f1845d4e5303c2ab91b      661 Packages.bz2

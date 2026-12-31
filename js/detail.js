@@ -6,6 +6,7 @@
   var lightboxImg = document.getElementById("lightboxImg");
   var CYDIA_ICON = "./CydiaIcon.png";
   var MENES_ICON = "./static/vendor/menes/icon/";
+  var currentPkg = null;
 
   function getQueryId() {
     var m = /[?&]id=([^&]*)/.exec(location.search || "");
@@ -69,7 +70,7 @@
 
     /* 4) 基本信息 */
     html += "<block>" +
-      "<p>版本 <strong>" + NB.esc(latest.version) + "</strong> · 下载量 <strong>" + NB.esc(NB.fmtNum(pkg.downloads)) + "</strong></p>" +
+      "<p>版本 <strong>" + NB.esc(latest.version) + '</strong> · 下载量 <strong id="pkgDownloads">' + NB.esc(NB.fmtNum(pkg.downloads)) + "</strong></p>" +
       "<p>最近更新 <strong>" + NB.esc(NB.fmtDate(pkg.updated)) + "</strong></p>" +
       "<hr /><p>" + NB.esc(pkg.summary || "暂无简介") + "</p></block>";
 
@@ -137,6 +138,18 @@
     bindShots();
   }
 
+
+  function refreshDownloads() {
+    if (!currentPkg || !NB.statsEndpoint) return;
+    NB.fetchStats(function (stats) {
+      if (!stats || !stats.packages) return;
+      var entry = stats.packages[currentPkg.id];
+      if (!entry) return;
+      var el = document.getElementById("pkgDownloads");
+      if (el) el.textContent = NB.fmtNum(entry.total);
+    });
+  }
+
   function bindShots() {
     var buttons = panel.getElementsByTagName("button"), i;
     for (i = 0; i < buttons.length; i++) {
@@ -152,6 +165,13 @@
     NB.toggle(lightbox, false);
     lightboxImg.removeAttribute("src");
   }
+
+  panel.addEventListener("click", function (e) {
+    e = e || window.event;
+    var target = e.target || e.srcElement;
+    if (!currentPkg || !NB.findUp(target, "data-download")) return;
+    setTimeout(refreshDownloads, 1200);
+  }, false);
 
   lightbox.onclick = closeLightbox;
   document.addEventListener("keydown", function (e) {
@@ -182,6 +202,8 @@
       return;
     }
     document.title = pkg.name + " · " + (meta.name || "软件源");
+    currentPkg = pkg;
     render(pkg, repo);
+    refreshDownloads();
   });
 })();

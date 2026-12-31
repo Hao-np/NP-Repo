@@ -3,7 +3,7 @@
   var NB = window.NEBULA;
   var $ = function (id) { return document.getElementById(id); };
   var catalog = $("catalog");
-  var state = { repo: null, query: "", section: "all", sort: "default" };
+  var state = { repo: null, query: "", section: "all", sort: "default", stats: null };
   var bound = false;
   var uptimeTimer = null;
 
@@ -253,6 +253,52 @@
     }, false);
   }
 
+
+  function toInt(value) {
+    var n = parseInt(value, 10);
+    return isNaN(n) ? 0 : n;
+  }
+
+  /* 把在线统计接口返回的计数合并进仓库数据 */
+  function applyStats(repo, stats) {
+    if (!repo || !stats || !stats.packages) return false;
+    var changed = false, i, j, p, entry;
+    for (i = 0; i < repo.packages.length; i++) {
+      p = repo.packages[i];
+      entry = stats.packages[p.id];
+      if (!entry) continue;
+      p.downloads = toInt(entry.total);
+      if (isArray(p.versions) && entry.versions) {
+        for (j = 0; j < p.versions.length; j++) {
+          if (entry.versions[p.versions[j].version] != null) {
+            p.versions[j].downloads = toInt(entry.versions[p.versions[j].version]);
+          }
+        }
+      }
+      changed = true;
+    }
+    if (!changed) return false;
+    var total = 0;
+    for (i = 0; i < repo.packages.length; i++) {
+      if (visible(repo.packages[i])) total += toInt(repo.packages[i].downloads);
+    }
+    if (repo.repo) repo.repo.totalDownloads = total;
+    return true;
+  }
+
+  function loadLiveStats() {
+    if (!NB.statsEndpoint) return;
+    NB.fetchStats(function (stats) {
+      if (!stats) return;
+      state.stats = stats;
+      if (!state.repo) return;
+      if (applyStats(state.repo, stats)) {
+        $("statDownloads").textContent = NB.fmtNum(state.repo.repo.totalDownloads);
+        renderCatalog();
+      }
+    });
+  }
+
   function showError(message) {
     $("repoName").textContent = "加载失败";
     $("repoDesc").textContent = "无法读取仓库数据";
@@ -271,6 +317,7 @@
       return;
     }
     state.repo = repo;
+    if (state.stats) applyStats(repo, state.stats);
     renderHeader(repo);
     renderFeatured(repo);
     renderChips(repo);
@@ -278,6 +325,7 @@
     renderCatalog();
   }
 
+  loadLiveStats();
   NB.loadRepo(function (repo, err) {
     if (err || !repo) {
       showError("请确认已执行构建并生成 cydia/repo.json，且通过 HTTP(S) 访问本页面。");
