@@ -10,4 +10,4 @@ window.NEBULA = window.NEBULA || {};
  * 填写示例："https://stats.haonp.top" 或本地测试 "http://127.0.0.1:8787"
  * 接口部署方式见 DEPLOY.md 的「下载统计」章节（单文件 scripts/stats_server.py，可直接放服务器运行）。
  */
-window.NEBULA.statsEndpoint = "";
+window.NEBULA.statsEndpoint = "https://api.repo.haonp.top";
