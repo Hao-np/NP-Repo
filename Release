@@ -1,0 +1,25 @@
+Origin: NP Repo
+Label: NP Repo
+Suite: stable
+Version: 1.0.0
+Codename: ios
+Date: Thu, 31 Dec 2026 01:59:48 UTC
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: 精选 iOS 越狱插件与效率工具 · 适配 iOS 4 – iOS 14
+MD5Sum:
+ 9e0598a6cca6876fcb1e0e90bc3d8239     6344 Packages
+ cb8156fde8ef42c92d417018baf00835     2584 Packages.gz
+ 57cda636d0f1f5f54aeccab5e81f38db     2746 Packages.bz2
+SHA1:
+ 1a277546f208e9957772f43fa5cd49dd51d7b8d6     6344 Packages
+ dd9d47668fb5a7e9ae11b9d5fc7bbede670d92b2     2584 Packages.gz
+ fb2bcf41f1abb80616118162bd17bdecfc6e7064     2746 Packages.bz2
+SHA256:
+ efe2020883f351c13a5207a798f6233bb4ee71fc8d20dda9902f4f808f522b9e     6344 Packages
+ f129009493225f3ef4f018cb8241691963bbb6a693ce14ead7b19c081b70b244     2584 Packages.gz
+ 25121577eb6abebc3180bd05b2b945283bee78f194cd3cfbd1cfa610830ea39d     2746 Packages.bz2
+SHA512:
+ c2cafa9397fd3a11c234f50e4f1c375b469e7e2b7b3df047cd0440fbd5a399936e2dbbbb88be580c200bf0efcdcea8b41b1a938d7169b9e068385810a5c9247a     6344 Packages
+ 6220ce48bb5339f47c49445daedcef0794b623ec353f07d98045d46816e2de89589363825d90e2a6aabbcd62f32f286246b535064f49a2f9da448866cda3eb08     2584 Packages.gz
+ 51b7411772af0ae1aec2eb7b5d596d73e761c98ca73c6e0f1579f02eeb5bacca0d6f7e9c667a6cce971c38c500e017e92576a259da29cf1e95bdfad598437203     2746 Packages.bz2

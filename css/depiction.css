@@ -1,0 +1,157 @@
+/* 发布页（depiction）扩展样式：基于 menes 的 Cydia pinstripe 主题，兼容 iOS 4+ */
+html { background: #efeff4; min-height: 100%; }
+/* iOS 6 及以下（cytyle-faux）：纹理铺满整页，避免平板两侧或横向滚动后露出纯色区域 */
+html.cytyle-faux {
+  background-color: #c7ced5;
+  background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAABCAIAAACdaSOZAAAAFElEQVQIHWM4euYKErp0+tINIAIAuHQQ4rDrv5YAAAAASUVORK5CYII=");
+}
+html.cytyle-faux body.pinstripe { background: transparent; }
+body { font-family: "RepoFont", "ZCOOL KuaiLe", "Noto Sans SC", -apple-system, "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; overflow-x: hidden; }
+panel > fieldset { min-width: 0; max-width: 100%; }
+
+/* 文本块（软件介绍 / 更新日志） */
+panel .pkg-intro p { text-align: left; word-break: break-word; word-wrap: break-word; }
+panel .pkg-intro p:first-child { margin-top: 0; }
+panel .pkg-intro p:last-child { margin-bottom: 0; }
+
+/* 截图卡片（用 div 而不是 fieldset：旧 WebKit 的 fieldset 会被 nowrap 内容撑宽，导致整页横向溢出） */
+panel > div.shots-field {
+  display: block;
+  position: relative;
+  margin: 9px 0;
+  background: #ffffff;
+  border-top: 1px solid #c8c7cc;
+  border-bottom: 1px solid #c8c7cc;
+  overflow: hidden;
+}
+.cytyle-faux panel > div.shots-field {
+  margin: 9px;
+  border: 1px solid #999999;
+  border-radius: 9px;
+  -webkit-border-radius: 9px;
+}
+.cytyle-flat.cytyle-hair panel > div.shots-field {
+  border-top-width: 0.5px;
+  border-bottom-width: 0.5px;
+}
+panel > div.shots-field > div.pkg-shots {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 12px 12px 12px 15px;
+  white-space: nowrap;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  font-size: 0;
+}
+panel > div.shots-field > div.pkg-shots::-webkit-scrollbar { display: none; }
+panel .pkg-shots > .pkg-shot {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 10px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  line-height: 0;
+  cursor: zoom-in;
+  -webkit-appearance: none;
+  appearance: none;
+}
+panel .pkg-shot img {
+  display: block;
+  width: auto;
+  height: 250px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, .08);
+  background: #efeff4;
+}
+
+/* 依赖标签 */
+panel fieldset > div.pkg-deps {
+  margin: 0;
+  padding: 10px 15px 4px;
+  font-size: 0;
+}
+panel .pkg-deps .dep-tag {
+  display: inline-block;
+  vertical-align: top;
+  margin: 0 8px 8px 0;
+  padding: 5px 10px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  background: #efeff4;
+  color: #3a3a3c;
+  font-size: 14px;
+  line-height: 1.3;
+  word-break: break-all;
+}
+
+/* 版本历史 */
+panel .ver-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  -webkit-border-radius: 6px;
+  background: #efeff4;
+  color: #6d6d72 !important;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  vertical-align: 1px;
+}
+panel fieldset.versions > a > div > div { padding-top: 11px; padding-bottom: 11px; }
+
+/* 源信息（与参考站一致） */
+panel fieldset.source > div.source-description { padding: 9px 16px; min-height: 43px; }
+panel fieldset.source > div.source-description,
+panel fieldset.source > div.source-description p {
+  display: block;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: #6d6d72;
+  letter-spacing: .01em;
+  word-break: break-word;
+}
+panel fieldset.source > div.source-description p { margin: 0; text-align: left; }
+
+/* 页脚 */
+panel div#footer {
+  margin: 18px 16px 24px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #6d6d72;
+  text-align: center;
+}
+panel div#footer p { margin: 0; }
+panel div#footer a { color: #6d6d72; }
+
+/* 截图灯箱 */
+#lightbox {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 9999;
+  display: table;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, .92);
+  cursor: zoom-out;
+  -webkit-tap-highlight-color: transparent;
+}
+#lightbox[hidden] { display: none !important; }
+#lightboxInner { display: table-cell; vertical-align: middle; text-align: center; padding: 16px; }
+#lightbox img { display: inline-block; max-width: 100%; max-height: 100%; border-radius: 8px; -webkit-border-radius: 8px; }
+
+@media (min-width: 700px) {
+  body { width: 100%; }
+  panel { width: 414px; margin-left: auto; margin-right: auto; }
+  panel .pkg-shot img { height: 230px; }
+}

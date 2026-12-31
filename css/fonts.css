@@ -1,0 +1,11 @@
+/* 本地字体：站酷快乐体 ZCOOL KuaiLe（与 haonp.top 相同的字体），SIL OFL 1.1
+   多格式回退：woff2（新系统）→ woff（iOS 6 等）→ ttf（iOS 4/5 等） */
+@font-face {
+  font-family: "RepoFont";
+  src: url("../static/fonts/zcool-kuaile.woff2") format("woff2"),
+       url("../static/fonts/zcool-kuaile.woff") format("woff"),
+       url("../static/fonts/zcool-kuaile.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
