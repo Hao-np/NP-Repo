@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T09:59:48+08:00",
+  "generatedAt": "2026-12-31T12:09:32+08:00",
   "repo": {
     "name": "NP Repo",
     "label": "NP Repo",
-    "description": "精选 iOS 越狱插件与效率工具 · 适配 iOS 4 – iOS 14",
-    "url": "http://apple.haonp.top/cydia/",
-    "homepage": "http://apple.haonp.top/cydia/",
+    "description": "由Hao搭建的个人源，欢迎使用。",
+    "url": "http://repo.haonp.top/",
+    "homepage": "http://repo.haonp.top/",
     "maintainer": "Nebula Team <maintainer@example.com>",
     "author": "Nebula Team",
     "icon": "icons/repo-icon.png",
@@ -13,268 +13,18 @@
     "suite": "stable",
     "codename": "ios",
     "version": "1.0.0",
-    "packageCount": 4,
-    "totalDownloads": 2,
-    "updated": "2026-12-31",
-    "addToCydia": "cydia://url/https://cydia.saurik.com/api/share#?source=http%3A%2F%2Fapple.haonp.top%2Fcydia%2F",
+    "packageCount": 0,
+    "totalDownloads": 0,
+    "updated": "",
+    "addToCydia": "cydia://url/https://cydia.saurik.com/api/share#?source=http%3A%2F%2Frepo.haonp.top%2F",
     "footer": {
       "since": "2026-01-01",
       "icp": "",
       "icpUrl": "",
-      "github": "https://github.com/YOURNAME/cydia-repo",
-      "homepage": "http://apple.haonp.top/cydia/"
+      "github": "https://github.com/Hao-np/NP-Repo",
+      "homepage": "http://repo.haonp.top/"
     }
   },
-  "sections": [
-    {
-      "id": "Tweaks",
-      "name": "插件",
-      "count": 2
-    },
-    {
-      "id": "Themes",
-      "name": "主题美化",
-      "count": 1
-    },
-    {
-      "id": "Utilities",
-      "name": "实用工具",
-      "count": 1
-    }
-  ],
-  "packages": [
-    {
-      "id": "com.nebula.aurora",
-      "name": "Aurora 主题",
-      "version": "1.1.0",
-      "summary": "极光渐变风格的图标、控制中心与设置界面主题",
-      "description": "Aurora 是一套以极光为灵感的系统主题。\n\n• 120+ 系统应用图标重绘，渐变描边风格\n• 控制中心磨砂玻璃卡片与自定义圆角\n• 动态色彩跟随壁纸，支持深色模式\n• 附带 4 张极光壁纸与 2 套状态栏样式",
-      "section": "Themes",
-      "sectionName": "主题美化",
-      "author": "Nebula Team",
-      "maintainer": "Nebula Team <maintainer@example.com>",
-      "architecture": "iphoneos-arm",
-      "icon": "icons/com.nebula.aurora.png",
-      "screenshots": [
-        "screenshots/com.nebula.aurora-1.jpg",
-        "screenshots/com.nebula.aurora-2.jpg",
-        "screenshots/com.nebula.aurora-3.jpg"
-      ],
-      "homepage": "https://github.com/YOURNAME/cydia-repo",
-      "depends": "mobilesubstrate, firmware (>= 4.0)",
-      "conflicts": "",
-      "replaces": "",
-      "provides": "",
-      "featured": false,
-      "hue": 205,
-      "tags": [
-        "主题",
-        "美化"
-      ],
-      "changelog": "v1.1.0\n- 首次发布\n- 120+ 图标、控制中心与壁纸",
-      "size": 938,
-      "installedSize": 32,
-      "downloads": 0,
-      "updated": "2026-12-31",
-      "visible": true,
-      "versions": [
-        {
-          "version": "1.1.0",
-          "architecture": "iphoneos-arm",
-          "size": 938,
-          "installedSize": 32,
-          "filename": "debs/com.nebula.aurora/1.1.0_iphoneos-arm.deb",
-          "date": "2026-12-31",
-          "depends": "mobilesubstrate, firmware (>= 4.0)",
-          "summary": "Aurora gradient theme for iOS",
-          "downloads": 0,
-          "digests": {
-            "md5": "9e56e7fe1d7a11adff7438c888471dc5",
-            "sha1": "06943b52b58d5d0f4c592e02f7bb5098c40ef02e",
-            "sha256": "9ebd4a82818698e87eecddc7764d9de2c0c2e3785496f167d7fae11a8a410580",
-            "sha512": "565284aba5bb44f10acf46ad6e59bfed4ce9f451d661b395570c6886091c69711e75d0e930f87f9b8777f04c54c989cb11ed20d911a259165a2d29edeab87ccc"
-          }
-        }
-      ]
-    },
-    {
-      "id": "com.nebula.demotweak",
-      "name": "星云示例插件",
-      "version": "1.2.0",
-      "summary": "为 iPhone 带来灵动岛增强与手势自定义的示例插件",
-      "description": "这是 NP Repo 自带的演示插件，用来展示越狱源的完整能力：\n\n• 灵动岛实时活动常驻显示，支持音乐、计时与导航\n• 长按手势自定义快捷动作，可绑定锁屏与主屏幕\n• 震动强度五档可调，自动适配系统深色模式\n• 原生 arm 构建，适配 iOS 4 – 14\n\n上传该 DEB 后，构建脚本会自动解析 control 文件、生成 APT 索引，并把图标、截图与版本历史展示在源站页面上。",
-      "section": "Tweaks",
-      "sectionName": "插件",
-      "author": "Nebula Team",
-      "maintainer": "Nebula Team <maintainer@example.com>",
-      "architecture": "iphoneos-arm",
-      "icon": "icons/com.nebula.demotweak.png",
-      "screenshots": [
-        "screenshots/com.nebula.demotweak-1.jpg",
-        "screenshots/com.nebula.demotweak-2.jpg",
-        "screenshots/com.nebula.demotweak-3.jpg"
-      ],
-      "homepage": "https://github.com/YOURNAME/cydia-repo",
-      "depends": "mobilesubstrate, firmware (>= 4.0)",
-      "conflicts": "",
-      "replaces": "",
-      "provides": "",
-      "featured": true,
-      "hue": 250,
-      "tags": [
-        "越狱",
-        "系统增强"
-      ],
-      "changelog": "v1.2.0\n- 新增 Haptic Touch 强度调节（五档）\n- 修复旧版 iOS 下偶发失效的问题\n- 优化灵动岛音乐波形动效\n\nv1.0.0\n- 首次发布：灵动岛增强、手势自定义",
-      "size": 984,
-      "installedSize": 32,
-      "downloads": 1,
-      "updated": "2026-12-31",
-      "visible": true,
-      "versions": [
-        {
-          "version": "1.0.0",
-          "architecture": "iphoneos-arm",
-          "size": 936,
-          "installedSize": 32,
-          "filename": "debs/com.nebula.demotweak/1.0.0_iphoneos-arm.deb",
-          "date": "2026-12-31",
-          "depends": "mobilesubstrate, firmware (>= 4.0)",
-          "summary": "Demo tweak for Nebula Repo",
-          "downloads": 0,
-          "digests": {
-            "md5": "b38ec02a8c74ccfc6e7e0f6ae353bcba",
-            "sha1": "e23a5e7b18b04c1d47ea7f39484149fa1a12c3de",
-            "sha256": "c9d190cccff7fea01f2ccf9d14237819bccd964f4f5271d674c452df803c4a6f",
-            "sha512": "ec2ca165b6a8f67e26347cf49617a2f7e040ab984c7da150f0e5b27e4a1d8ccb5ebb68389631468ef72b00fee810cb90742c93a04b10d3f24583e795affc9934"
-          }
-        },
-        {
-          "version": "1.2.0",
-          "architecture": "iphoneos-arm",
-          "size": 984,
-          "installedSize": 32,
-          "filename": "debs/com.nebula.demotweak/1.2.0_iphoneos-arm.deb",
-          "date": "2026-12-31",
-          "depends": "mobilesubstrate, firmware (>= 4.0)",
-          "summary": "Demo tweak for Nebula Repo",
-          "downloads": 1,
-          "digests": {
-            "md5": "b7e701c4fa63bc9580c21ab96704dc26",
-            "sha1": "808c028b6edb17ed9226c0f436e4305de58311e1",
-            "sha256": "90550ef8083dd81d65eff01a0e0a8326d1de5939ffefffb108420f39dcd89518",
-            "sha512": "3b89509c78ed49b56f08e5e11245833ab70013bf960d6797f50bd1c037e34012e94792591169ddd9a79696ef8fb130bb62f46e31684e3415abe772eaaeb33325"
-          }
-        }
-      ]
-    },
-    {
-      "id": "com.nebula.focusflow",
-      "name": "FocusFlow 专注模式",
-      "version": "2.0.1",
-      "summary": "为专注模式添加强制应用白名单与自动切换规则",
-      "description": "FocusFlow 把 iOS 的专注模式变成真正可用的效率工具。\n\n• 深度专注：锁定娱乐类应用，白名单随时可用\n• 自动切换：连接耳机、到达地点或日程开始时自动开启\n• 专注时长统计，回顾每天的高效时段\n• 与系统专注模式无缝集成，不额外耗电",
-      "section": "Tweaks",
-      "sectionName": "插件",
-      "author": "Nebula Team",
-      "maintainer": "Nebula Team <maintainer@example.com>",
-      "architecture": "iphoneos-arm",
-      "icon": "icons/com.nebula.focusflow.png",
-      "screenshots": [
-        "screenshots/com.nebula.focusflow-1.jpg",
-        "screenshots/com.nebula.focusflow-2.jpg",
-        "screenshots/com.nebula.focusflow-3.jpg"
-      ],
-      "homepage": "https://github.com/YOURNAME/cydia-repo",
-      "depends": "mobilesubstrate, firmware (>= 4.0)",
-      "conflicts": "",
-      "replaces": "",
-      "provides": "",
-      "featured": false,
-      "hue": 22,
-      "tags": [
-        "效率",
-        "专注"
-      ],
-      "changelog": "v2.0.1\n- 首次发布\n- 支持深度专注、自动切换与时长统计",
-      "size": 956,
-      "installedSize": 32,
-      "downloads": 0,
-      "updated": "2026-12-31",
-      "visible": true,
-      "versions": [
-        {
-          "version": "2.0.1",
-          "architecture": "iphoneos-arm",
-          "size": 956,
-          "installedSize": 32,
-          "filename": "debs/com.nebula.focusflow/2.0.1_iphoneos-arm.deb",
-          "date": "2026-12-31",
-          "depends": "mobilesubstrate, firmware (>= 4.0)",
-          "summary": "Advanced focus mode with app whitelist",
-          "downloads": 0,
-          "digests": {
-            "md5": "9b10719f40f64dc21b184ca4701e26fa",
-            "sha1": "c0e92bead28cb246a347571a8787be7971c7a0ce",
-            "sha256": "02e22b2a129080d122fb0506f1d752d869ed0c7fe6f95f86221e87f1d38f6ca1",
-            "sha512": "20ee818c79b623050f6b71c04b556e2ddd8292fc37762342c30a34d291c94c0201601b69b7f258a35412b1935b5510c574fb17d81a9ed1ace0a3eed09b3b3814"
-          }
-        }
-      ]
-    },
-    {
-      "id": "com.nebula.quickclear",
-      "name": "QuickClear 通知清理",
-      "version": "1.0.3",
-      "summary": "一键清理通知中心与锁屏堆积的通知，支持自动规则",
-      "description": "通知中心堆满了吗？QuickClear 让清理变得优雅而迅速。\n\n• 一键清空通知中心与锁屏通知\n• 按应用分组清理，保留重要提醒\n• 定时自动执行，低电量模式自动暂停\n• 支持 3D Touch / 长按手势触发",
-      "section": "Utilities",
-      "sectionName": "实用工具",
-      "author": "Nebula Team",
-      "maintainer": "Nebula Team <maintainer@example.com>",
-      "architecture": "iphoneos-arm",
-      "icon": "icons/com.nebula.quickclear.png",
-      "screenshots": [
-        "screenshots/com.nebula.quickclear-1.jpg",
-        "screenshots/com.nebula.quickclear-2.jpg",
-        "screenshots/com.nebula.quickclear-3.jpg"
-      ],
-      "homepage": "https://github.com/YOURNAME/cydia-repo",
-      "depends": "mobilesubstrate, firmware (>= 4.0)",
-      "conflicts": "",
-      "replaces": "",
-      "provides": "",
-      "featured": true,
-      "hue": 197,
-      "tags": [
-        "效率",
-        "通知"
-      ],
-      "changelog": "v1.0.3\n- 首次发布\n- 支持按应用分组清理与定时规则",
-      "size": 954,
-      "installedSize": 32,
-      "downloads": 1,
-      "updated": "2026-12-31",
-      "visible": true,
-      "versions": [
-        {
-          "version": "1.0.3",
-          "architecture": "iphoneos-arm",
-          "size": 954,
-          "installedSize": 32,
-          "filename": "debs/com.nebula.quickclear/1.0.3_iphoneos-arm.deb",
-          "date": "2026-12-31",
-          "depends": "mobilesubstrate, firmware (>= 4.0)",
-          "summary": "Clean notification center with one tap",
-          "downloads": 1,
-          "digests": {
-            "md5": "a83cebee9f17d96b4c0ed3ff0d57c9a7",
-            "sha1": "55a656188619baf09578d119856e58a2fcc956be",
-            "sha256": "4c789c30afb6ffebc9a164da45a97dac7f2a7ad7142e1ce57a820cf7b7081637",
-            "sha512": "4b876757c995ea48e355ea8f937fea21955f2369a2e2d676f9371751fdca28f83041039ab1dd86a279442dc6c9e1e57a4c53caae3db6c7ea784c43889f5590b7"
-          }
-        }
-      ]
-    }
-  ]
+  "sections": [],
+  "packages": []
 }
