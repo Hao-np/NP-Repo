@@ -1,0 +1,19 @@
+Package: top.haonp.clutch
+Version: 1.7.8
+Architecture: iphoneos-arm
+Priority: optional
+Section: Utilities
+Maintainer: haonp
+Author: haonp
+Name: Clutch+
+Depiction: http://repo.haonp.top/detail.html?id=top.haonp.clutch
+Icon: http://repo.haonp.top/icons/top.haonp.clutch.png
+Description: Clutch+ — 图形化 IPA 砸壳工具。支持 iOS 4–10、批量砸壳、可配置文件命名格式。
+Homepage: https://github.com/KJCracks/Clutch
+Filename: debs/top.haonp.clutch/1.7.8_iphoneos-arm.deb
+Size: 3143716
+Depends: firmware (>= 4.0)
+MD5sum: cc2d1a57119accee3e46f360534e2541
+SHA1: 593e9e48ffd1f06b5bac980a98970d4ef21e0e70
+SHA256: 1eb48eae9a582d4a23c10ea084c9e9be9ed27c5c60d4f890a48ec7d15cf0bd5f
+SHA512: 1ba7a5ed61c0ea34facc8877ea08700e0cfee7194f68425ce25a9638ec3c18eb265cd5704d8d42d8a2865fcf01650320d18af1c7cdbcac85fbdf6a70e64c0043
